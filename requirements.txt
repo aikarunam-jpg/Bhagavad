@@ -1,0 +1,3 @@
+maxapi
+python-telegram-bot
+aiohttp
